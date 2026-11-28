@@ -1,0 +1,45 @@
+VALIDACIÓN DE QUÉDATE CON DATOS REALES
+
+Fuente: "Predict Students' Dropout and Academic Success", UCI Machine Learning Repository (dataset 697).
+Autores: Realinho, V., Vieira Martins, M., Machado, J. y Baptista, L. (2021). Instituto Politécnico de Portalegre, Portugal.
+Licencia: Creative Commons Attribution 4.0 (CC BY 4.0). Enlace: https://archive.ics.uci.edu/dataset/697
+Datos: 4,424 estudiantes reales de educación superior en Portugal. Resultado de cada estudiante: desertó (1,421), sigue matriculado (794) o se graduó (2,209).
+Importante: son datos de Portugal y de educación superior, no de colegios peruanos. Los usamos para comprobar que el tipo de señales de Quédate sí anticipa la deserción. Cálculos hechos por el equipo con Python.
+
+TASA GENERAL DE DESERCIÓN EN EL DATASET: 32.1 % (1,421 de 4,424).
+
+1. RENDIMIENTO ACADÉMICO TEMPRANO (equivale a "notas" y "cursos desaprobados" en Quédate)
+- Aprobó todos sus cursos del primer semestre: 8.7 % desertó.
+- Aprobó entre 50 % y 99 %: 28.4 % desertó.
+- Aprobó menos de la mitad: 72.9 % desertó.
+- No aprobó ningún curso: 91.6 % desertó.
+- Aprobó menos cursos en el segundo semestre que en el primero (rendimiento que cae): 43.6 % desertó, frente a 27.1 % de quienes se mantuvieron o mejoraron.
+
+2. SITUACIÓN ECONÓMICA (equivale a "trabajo", "costos" y "pasaje" en Quédate)
+- Pensiones NO al día: 86.6 % desertó, frente a 24.7 % de quienes estaban al día.
+- Tiene deudas con la institución: 62.0 % desertó, frente a 28.3 % sin deudas.
+- Becado: 12.2 % desertó, frente a 38.7 % sin beca.
+
+3. EDAD Y HORARIO (equivale a "extraedad" y "trabajo adolescente" en Quédate)
+- Ingresó con 20 años o menos: 21.2 % desertó.
+- Ingresó con más de 25 años: 55.9 % desertó.
+- Estudia de noche (suele indicar que trabaja): 42.9 % desertó, frente a 30.8 % de día.
+
+4. DEJAR DE PRESENTARSE (equivale a "faltas" en Quédate)
+- Dejó de rendir las evaluaciones de algún curso: 41.4 % desertó, frente a 31.0 % que rindió todas.
+
+5. LAS SEÑALES COMBINADAS PREDICEN MEJOR QUE CUALQUIERA SOLA
+Contamos 5 señales por estudiante: aprobó menos de la mitad en el primer semestre, pensiones atrasadas, deudas, rendimiento que cae en el segundo semestre e ingreso con más de 25 años.
+- 0 señales: 8.6 % desertó (1,999 estudiantes).
+- 1 señal: 32.9 % desertó (1,302).
+- 2 señales: 62.7 % desertó (711).
+- 3 señales: 87.8 % desertó (279).
+- 4 o 5 señales: 97.7 % desertó (133).
+- El 88 % de quienes desertaron tenía al menos 1 señal, y el 58 % tenía 2 o más.
+- Solo el 10 % de quienes NO desertaron tenía 2 o más señales.
+- Contar señales separa bien a quienes desertan de quienes no (AUC = 0.82; 0.5 sería azar y 1.0 sería perfecto).
+
+CONCLUSIÓN PARA EL PITCH
+Con 4,424 estudiantes reales comprobamos que sumar señales simples, como lo hace Quédate, anticipa la deserción: con 0 señales deserta menos de 1 de cada 10, y con 3 o más, casi 9 de cada 10. Lo que estos datos NO tienen es el PORQUÉ (las observaciones del tutor), y eso es justo lo que agrega Quédate con Gemini.
+
+Límites que debemos decir con honestidad: es otro país y otro nivel educativo; el rendimiento del semestre se conoce durante el año, así que es una alerta temprana, no una predicción perfecta.

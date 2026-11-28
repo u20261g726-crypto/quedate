@@ -1,0 +1,75 @@
+alumno_id,semana,autor,texto
+A001,6,Tutor(a),Buena exposición en Comunicación.
+A001,9,Tutor(a),Trabajó en grupo sin problema.
+A002,2,Tutor(a),Conversa mucho en clase.
+A003,3,Tutor(a),Conversa mucho en clase.
+A004,2,Tutor(a),Ayudó a un compañero con la tarea.
+A004,10,Tutor(a),Pregunta si puede pasarse a un CEBA porque 'igual va a repetir'.
+A004,13,Docente de Matemática,Entregó el examen en blanco.
+A004,15,Auxiliar,Desaprobó la segunda práctica de matemática y dijo 'yo no sirvo para esto'.
+A005,6,Tutor(a),Olvidó el cuaderno.
+A005,9,Tutor(a),Buena exposición en Comunicación.
+A006,1,Tutor(a),Conversa mucho en clase.
+A007,4,Tutor(a),Participa bien en clase.
+A007,9,Docente de Matemática,Vive en la parte alta del cerro; el bus no subió por el huaico.
+A007,10,Docente de Matemática,Dice que el pasaje subió y a veces no tiene para el carro.
+A007,11,Docente de Matemática,Llega tarde casi todos los días; camina 50 minutos.
+A008,2,Tutor(a),Conversa mucho en clase.
+A008,11,Tutor(a),Participa bien en clase.
+A009,1,Tutor(a),Participa bien en clase.
+A009,14,Tutor(a),Olvidó el cuaderno.
+A010,1,Tutor(a),Participa bien en clase.
+A011,6,Tutor(a),Participa bien en clase.
+A012,4,Tutor(a),Trabajó en grupo sin problema.
+A013,5,Tutor(a),Ayudó a un compañero con la tarea.
+A013,15,Tutor(a),Olvidó el cuaderno.
+A014,3,Tutor(a),Conversa mucho en clase.
+A015,4,Tutor(a),Conversa mucho en clase.
+A015,7,Tutor(a),No trajo las tareas; dice que no le alcanza el tiempo.
+A015,12,Tutor(a),Comentó que ayuda a su tío en el mercado mayorista desde las 4 a. m.
+A015,15,Docente de Matemática,Llegó con uniforme sucio y se quedó dormido en la segunda hora.
+A016,2,Tutor(a),Olvidó el cuaderno.
+A017,3,Tutor(a),Trabajó en grupo sin problema.
+A018,3,Tutor(a),Ayudó a un compañero con la tarea.
+A018,13,Docente de Matemática,"Muy responsable en clase cuando está, pero falta cada vez más."
+A018,14,Auxiliar,Se retiró antes porque su hermano estaba enfermo y no había quien lo cuide.
+A018,16,Tutor(a),Llega tarde porque deja a sus dos hermanos menores en el inicial.
+A019,5,Tutor(a),Conversa mucho en clase.
+A019,14,Tutor(a),Conversa mucho en clase.
+A020,5,Tutor(a),Olvidó el cuaderno.
+A021,5,Tutor(a),Participa bien en clase.
+A022,4,Tutor(a),Ayudó a un compañero con la tarea.
+A022,9,Tutor(a),"Respondió de mala manera a la profesora, algo que antes no hacía."
+A022,13,Auxiliar,Pelea con un compañero en el recreo. Se citó al apoderado y no asistió.
+A022,15,Docente de Matemática,Se le ve triste y aislado; dijo que en casa 'hay muchos problemas'.
+A023,1,Tutor(a),Ayudó a un compañero con la tarea.
+A023,14,Tutor(a),Olvidó el cuaderno.
+A024,5,Tutor(a),Participa bien en clase.
+A024,5,Auxiliar,Pidió cambiarse de sección. No quiso decir por qué.
+A024,8,Docente de Matemática,Encontramos un apodo ofensivo sobre él escrito en la carpeta.
+A024,15,Tutor(a),Come solo en el recreo; varios compañeros se ríen cuando habla.
+A025,2,Tutor(a),Conversa mucho en clase.
+A026,2,Tutor(a),Olvidó el cuaderno.
+A026,9,Auxiliar,Comentó que ayuda a su tío en el mercado mayorista desde las 4 a. m.
+A026,12,Tutor(a),Faltó lunes y viernes otra vez; un compañero dice que lo vio cargando en La Parada.
+A026,16,Docente de Matemática,Llegó con uniforme sucio y se quedó dormido en la segunda hora.
+A027,2,Tutor(a),Ayudó a un compañero con la tarea.
+A027,10,Tutor(a),Participa bien en clase.
+A028,3,Tutor(a),Buena exposición en Comunicación.
+A029,3,Tutor(a),Conversa mucho en clase.
+A029,13,Tutor(a),Buena exposición en Comunicación.
+A030,4,Tutor(a),Participa bien en clase.
+A030,12,Tutor(a),Olvidó el cuaderno.
+A031,4,Tutor(a),Participa bien en clase.
+A031,11,Tutor(a),Trabajó en grupo sin problema.
+A032,1,Tutor(a),Participa bien en clase.
+A032,5,Auxiliar,Entregó el examen en blanco.
+A032,6,Docente de Matemática,Pregunta si puede pasarse a un CEBA porque 'igual va a repetir'.
+A032,7,Auxiliar,Desaprobó la segunda práctica de matemática y dijo 'yo no sirvo para esto'.
+A033,6,Tutor(a),Conversa mucho en clase.
+A033,10,Auxiliar,Pelea con un compañero en el recreo. Se citó al apoderado y no asistió.
+A033,11,Tutor(a),"Respondió de mala manera a la profesora, algo que antes no hacía."
+A033,15,Auxiliar,Cuenta que se está mudando seguido entre la casa de su mamá y de su abuela.
+A034,6,Tutor(a),Participa bien en clase.
+A035,1,Tutor(a),Conversa mucho en clase.
+A036,1,Tutor(a),Participa bien en clase.
